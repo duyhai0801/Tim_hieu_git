@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>bai_4</title>
+</head>
+<body>
+
+<input type="text" id="1" placeholder="Nhập số">
+<br><br>
+
+<input type="text" id="2" placeholder="Nhập số">
+<br><br>
+
+<button onclick="tinhTong()">Tính tổng</button>
+
+<p id="ketQua"></p>
+
+<script>
+
+    function tinhTong() {
+
+        let a = Number(document.getElementById("1").value);
+
+        let b = Number(document.getElementById("2").value);
+
+        let tong = a + b;
+
+        document.getElementById("ketQua").innerHTML =
+            "Số thứ nhất: " + a +
+            "<br>Số thứ hai: " + b +
+            "<br>Tổng là: " + tong;
+
+    }
+
+</script>
+
+</body>
+</html>
